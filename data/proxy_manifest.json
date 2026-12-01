@@ -1,8 +1,8 @@
 {
   "chain_id": 8453,
   "files_sha256": {
-    "proxy_audit.json": "51411df7033f8d4fd644d26e86bcb2086bc0a60195501611a98ff0adda090603",
-    "proxy_history.json": "1ad35e3281eff3cc0dadd9db5b9bf0953bf44113524679122840d457b97f28cd"
+    "proxy_audit.json": "e1d9dd4cd56291c01bae7597e153eaa81b249a14efb578b2a7455b7acccb95f6",
+    "proxy_history.json": "d2b81bae08b83224c4359e90748e902454112a387550eab9f5ab42c9a52c93e1"
   },
   "note": "Integrity of public files only; NOT an EVM state proof.",
   "schema_version": "equity-lens-proxy-manifest-1"
