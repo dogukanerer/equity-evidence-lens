@@ -1,10 +1,11 @@
 # Equity Evidence Lens — current status
-Updated 2026-12-10, Europe/Istanbul. Goal ACTIVE; awaiting single publication approval.
+Updated 2026-12-10, Europe/Istanbul. RELEASED; all ten acceptance criteria satisfied.
 
-- Branch codex/production-readiness-2026-12-09; tested code/evidence f74a01b786de4d71191f5d8b2ec4ebd5c5886be1.
-- Merged remote main 21cf129 without dropping either history: 28 core / 25 proxy / 23 B20 / 58 changes. Three original untracked files preserved.
-- PASS: 186 full tests, clean stdlib-only environment, reproducible production build, independent 115-test review (no open high/critical), desktop/mobile browser, language/filter/disclosure/download, console and local HTTP files.
-- Ready: English-first bilingual dashboard, real Base + official API data, safe fail-closed build and CI, deployment/rollback docs, competition draft.
-- Existing production HTTPS responds 200 but is the OLD release. New release has NOT been pushed or deployed.
-- Next: obtain explicit batch approval for same repo branch/main + existing GitHub Pages URL, $0 extra spend; reconcile any new remote observations, push, run CI/deploy and verify live HTTPS. Do not mark COMPLETE before live criteria pass.
-- Details and known limits: RELEASE_REPORT.md; independent findings: INDEPENDENT_REVIEW.md; maintenance: DEPLOYMENT.md.
+- Public URL: https://dogukanerer.github.io/equity-evidence-lens/
+- Approved release 49f28f6; deployed evidence 5cfab40fa4bf2aa46d210d3f150fcbc0b2b9d989.
+- Working branch codex/production-readiness-2026-12-09; main updated without force push, all histories preserved, original three untracked files untouched.
+- PASS: 186 tests on CI Python 3.12/3.14; build; independent security/data review; actual public HTTPS desktop/mobile, two languages, filters/disclosure/JSON download; all 17 served files byte-identical to package.
+- GitHub Actions 48512511529 refresh/deploy SUCCESS; workflow active, daily 06:17 Istanbul schedule preserved; 29 core observations / 61 changes.
+- Additional spend $0. No application/X post submitted.
+- User next step: record demo, publish with @buildonbase, personally submit official form before 12 Dec 2026 23:59 UTC (13 Dec 02:59 Istanbul), confirm personal eligibility.
+- Release evidence: RELEASE_REPORT.md; submission drafts: COMPETITION_PACKAGE.md; upkeep/rollback: DEPLOYMENT.md.

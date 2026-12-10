@@ -1,6 +1,6 @@
 # Equity Evidence Lens — submission preparation
 
-Research checked 9 December 2026. Draft only: nothing has been posted or submitted. Replace release placeholders using `RELEASE_REPORT.md` after deployment verification. Do not describe a local build as the published release.
+Research checked 9 December 2026. Draft only: nothing has been posted or submitted. Release completion details are recorded below and in `RELEASE_REPORT.md`. The user must personally publish the demo and submit the entry.
 
 ## Eligibility assessment
 
@@ -18,26 +18,26 @@ The user must publish a demo post tagging `@buildonbase` and complete the offici
 
 **Long:** Equity Evidence Lens is a read-only monitoring tool for tokenized stocks on Base. It starts with AAPLc, NVDAc, and TSLAc and helps users trace a displayed observation back to its contract, block, source, and collection time. Its Python collection pipeline preserves history and produces JSON artifacts for independent inspection. B20 diagnostics distinguish raw token supply from multiplier-adjusted display units and check the arithmetic at a pinned block. Historical differences are observations to investigate, not automatic security findings. File hashes help verify exported-file integrity; they are not cryptographic proofs of blockchain state or backing. The product does not infer reserves, ownership rights, or trading eligibility from token supply. No wallet signature, custody, or transaction is required.
 
-These descriptions cover the inspected source baseline. Add official-API reconciliation, bilingual interface, or new freshness behavior to the final submission only after the release report confirms those features passed acceptance.
+The completed release adds an English-first interface with Turkish support, timestamp-based freshness, asset-filtered change review, and official Coinbase API reference observations. API supply and NAV retain their separate observation times; NAV is not presented as an executable price, and unspecified currency is not guessed.
 
 ## Original work and release evidence
 
 Existing campaign-period work visible in the repository includes Base observation history, comparison/export manifests, event review, limited proxy diagnostics, and B20 native multiplier probes/history. These already exist; do not relabel them as new work from this completion pass. Git records inspected include observation commit `3807a6f` dated 8 December 2026. File timestamps alone do not establish authorship or release dates.
 
-For the final form, attach the exact completion-pass diff and acceptance evidence from `RELEASE_REPORT.md`. Describe only merged, tested features and separate earlier work from subsequent extensions. The parent release owner must fill these fields:
+For the final form, attach the exact completion-pass diff and acceptance evidence from `RELEASE_REPORT.md`. Describe only merged, tested features and separate earlier work from subsequent extensions. Completion-pass additions: bilingual responsive dashboard and evidence downloads; official API collection with NULL handling, bounded pagination and outage retention; strict common-block packaging, recomputed derived-data validation, precision and integrity fixes; safe CI publication and documented rollback. Earlier collector/history features remain attributed to the existing project. Implementation range: `21cf129..49f28f6`, including the history-preserving merge.
 
 | Evidence | Value |
 | --- | --- |
 | Repository | https://github.com/dogukanerer/equity-evidence-lens |
-| Final source commit | Pending release report |
-| Verified public HTTPS URL | Pending deployment approval and live checks |
+| Approved release source commit | `49f28f6`; deployed evidence `5cfab40fa4bf2aa46d210d3f150fcbc0b2b9d989` |
+| Public HTTPS URL | https://dogukanerer.github.io/equity-evidence-lens/ — verified live 10 December 2026 |
 | Demo video / X URL | User must record and publish |
-| Tests and independent review | Use final release report; no result assumed here |
+| Tests and independent review | 186 tests passed on CI Python 3.12/3.14; independent review closed high/critical findings; public desktop/mobile and JSON download passed |
 | Users / revenue / awards | No verified claims available |
 
 ## Two-minute demo script
 
-Record the real published release; if deployment remains pending, clearly label a local recording and do not call it live production.
+Record the verified public release at https://dogukanerer.github.io/equity-evidence-lens/. Keep the current block/time visible; live counts can increase with scheduled refreshes.
 
 1. **0:00–0:20:** Open the dashboard. “Token supply is not proof of reserves. This tool shows what was observed and where it came from.” Show the displayed collection time and freshness state.
 2. **0:20–0:45:** Inspect one asset. Show its contract address, block reference, raw supply, and available source links. Follow the block link.
@@ -48,7 +48,7 @@ Record the real published release; if deployment remains pending, clearly label 
 
 ## X draft
 
-Building Equity Evidence Lens on Base: inspect tokenized-stock supply, B20 multipliers, timestamps and historical changes, with downloadable evidence. Read-only; no wallet needed. Demo: [VIDEO] App: [VERIFIED_URL] @buildonbase
+Building Equity Evidence Lens on Base: inspect tokenized-stock supply, B20 multipliers, timestamps and historical changes, with downloadable evidence. Read-only; no wallet needed. Demo: [YOUR_VIDEO_URL] App: https://dogukanerer.github.io/equity-evidence-lens/ @buildonbase
 
 ## Form answer draft
 
@@ -57,8 +57,8 @@ The official form link could not be inspected through the research tool, so thes
 - **Project:** Equity Evidence Lens.
 - **Track:** Programmable Stock Markets — market evidence infrastructure; category acceptance is subject to review.
 - **Problem:** Token units, underlying exposure, reference values, and source freshness are easy to confuse. Builders need inspectable observations and explicit limitations.
-- **Solution:** Use the short or long description above, adding only accepted release changes.
-- **Base integration:** Read-only Base mainnet RPC observations and B20/ERC-8056 accounting diagnostics. Include official API integration only if validated in the final build.
+- **Solution:** Use the short or long description and completed-release paragraph above.
+- **Base integration:** Read-only Base mainnet RPC observations and B20/ERC-8056 accounting diagnostics. Official Coinbase Tokenized Stocks API observations are independently timestamped and compared without assuming a common block.
 - **What was built during the campaign:** Provide the verified commit range and feature list from the release report; distinguish existing components from completion-pass changes.
 - **Team / contact / residency / eligibility:** User to complete accurately; do not infer from timezone or account name.
 - **Traction:** No verified usage metrics claimed.
