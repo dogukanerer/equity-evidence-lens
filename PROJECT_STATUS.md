@@ -1,10 +1,10 @@
 # Equity Evidence Lens — current status
-Updated 2026-12-09 (Europe/Istanbul). Goal ACTIVE; public release requires explicit user approval.
+Updated 2026-12-10, Europe/Istanbul. Goal ACTIVE; awaiting single publication approval.
 
-- Preserved original commit 052e7b1 via codex/rollback-2026-12-09 and all three pre-existing untracked files.
-- Working branch codex/production-readiness-2026-12-09 safely fast-forwarded to remote 3807a6f (26 core observations / 53 sampled changes).
-- Baseline: 164 unittest tests PASS; original four offline validators PASS (before remote sync).
-- Work underway: bilingual English-first dashboard, official API reference evidence, independent data/security audit, production packaging/CI, competition package.
-- Agents: data_security_review owns existing engine/scripts validation fixes; release_infrastructure owns build/CI/deployment docs; competition_research owns competition package. Root owns dashboard/new API modules and integration.
-- No push, deployment, submission, paid service or account changes authorized.
-- Next: integrate renderer + API, validate real sources, test desktop/mobile, resolve independent review, prepare single concrete release approval.
+- Branch codex/production-readiness-2026-12-09; tested code/evidence f74a01b786de4d71191f5d8b2ec4ebd5c5886be1.
+- Merged remote main 21cf129 without dropping either history: 28 core / 25 proxy / 23 B20 / 58 changes. Three original untracked files preserved.
+- PASS: 186 full tests, clean stdlib-only environment, reproducible production build, independent 115-test review (no open high/critical), desktop/mobile browser, language/filter/disclosure/download, console and local HTTP files.
+- Ready: English-first bilingual dashboard, real Base + official API data, safe fail-closed build and CI, deployment/rollback docs, competition draft.
+- Existing production HTTPS responds 200 but is the OLD release. New release has NOT been pushed or deployed.
+- Next: obtain explicit batch approval for same repo branch/main + existing GitHub Pages URL, $0 extra spend; reconcile any new remote observations, push, run CI/deploy and verify live HTTPS. Do not mark COMPLETE before live criteria pass.
+- Details and known limits: RELEASE_REPORT.md; independent findings: INDEPENDENT_REVIEW.md; maintenance: DEPLOYMENT.md.
