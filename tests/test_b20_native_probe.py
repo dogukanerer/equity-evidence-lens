@@ -47,6 +47,12 @@ class Fake:
         return {'jsonrpc':'2.0','id':1,'result':val}
 
 class Tests(unittest.TestCase):
+    def test_out_of_abi_range_history_values_rejected(self):
+        vals=Fake().values['AAPLc'].copy()
+        vals['total_supply_raw']=2**256
+        vals['total_supply_ui_raw']=2**256
+        with self.assertRaises(b20.ProbeError):
+            b20.normalize_asset_values(vals,STAMP)
     def test_selectors(self):
         self.assertEqual(b20.SELECTORS,{
             'total_supply_raw':'0x18160ddd','decimals':'0x313ce567',

@@ -69,7 +69,7 @@ def normalize_asset_values(raw, block_ts):
     future = raw['new_ui_multiplier']
     at = raw['effective_at']
     supplied_ui = raw['total_supply_ui_raw']
-    if any(not isinstance(x, int) or isinstance(x, bool) or x < 0 for x in raw.values()):
+    if any(not isinstance(x, int) or isinstance(x, bool) or not 0 <= x < 2**256 for x in raw.values()):
         raise ProbeError('UNSIGNED_B20_VALUE_EXPECTED')
     if not (6 <= dec <= 18):
         raise ProbeError('UNSUPPORTED_B20_DECIMALS')

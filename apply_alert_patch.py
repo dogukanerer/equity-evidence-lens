@@ -20,6 +20,15 @@ def plan(root=ROOT):
                   'run: python scripts/event_review.py\n',
                   'cp data/alerts.json data/alerts_manifest.json _site/data/')
         if all(x in body for x in required): return None
+        builder = root / 'scripts/build_site.py'
+        if (all(x in body for x in required[:2]) and 'run: python scripts/build_site.py' in body
+                and builder.is_file()):
+            # The production packager replaces the old ad-hoc copy commands.
+            import ast
+            tree = ast.parse(builder.read_text(encoding='utf-8'))
+            literals = {n.value for n in ast.walk(tree) if isinstance(n, ast.Constant) and isinstance(n.value, str)}
+            if {'alerts', 'alerts_manifest'}.issubset(literals):
+                return None
         raise RuntimeError('INCOMPLETE_V5_WORKFLOW_PATCH')
     markers={
       'precheck':'      - name: Validate prior proxy evidence (offline, if available)\n',

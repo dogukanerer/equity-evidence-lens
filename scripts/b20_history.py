@@ -173,7 +173,9 @@ def render_section(history):
     cards=[]
     for item in latest['assets']:
         ticker=item['ticker']
-        raw=Decimal(item['raw_supply_units']); ui=Decimal(item['ui_adjusted_supply_units']); delta=ui-raw
+        with localcontext() as context:
+            context.prec = 130
+            raw=Decimal(item['raw_supply_units']); ui=Decimal(item['ui_adjusted_supply_units']); delta=ui-raw
         pending=item['pending_multiplier_update']
         old=pmap.get(ticker)
         if old is None:

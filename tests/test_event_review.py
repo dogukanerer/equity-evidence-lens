@@ -177,7 +177,10 @@ class EventReviewTests(unittest.TestCase):
         self.assertIsNone(plan(ROOT))
         text=(ROOT/'.github/workflows/equity-evidence-pages.yml').read_text()
         self.assertLess(text.index('run: python scripts/event_review.py'),text.index('name: Save complete history'))
-        self.assertIn('cp data/alerts.json data/alerts_manifest.json _site/data/',text)
+        self.assertIn('run: python scripts/build_site.py',text)
+        from scripts.build_site import PUBLIC_DATA
+        self.assertIn('data/alerts.json', PUBLIC_DATA)
+        self.assertIn('data/alerts_manifest.json', PUBLIC_DATA)
     def test_patch_unknown_workflow_stops(self):
         from apply_alert_patch import plan
         with tempfile.TemporaryDirectory() as d:

@@ -44,6 +44,12 @@ class EquityFixture:
         return {'jsonrpc':'2.0','id':1,'result':value}
 
 class EquityLensTests(unittest.TestCase):
+    def test_percentage_preserves_large_uint256_integer_digits(self):
+        old, new = make_demo()
+        old['assets'][0]['total_supply_raw'] = '1'
+        new['assets'][0]['total_supply_raw'] = str(2**256-1)
+        result = compare(old, new)['results'][0]
+        self.assertEqual(result['raw_supply_pct_change'], str((2**256-2)*100)+'.000000')
     def test_old_rpc_rejects_send(self):
         with self.assertRaises(ValueError): validate_rpc_request('eth_sendTransaction', [])
     def test_block_tag_rejects_non_string(self):

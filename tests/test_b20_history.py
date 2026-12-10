@@ -43,6 +43,14 @@ def record(block,*,multiplier=None,pending=False):
             'assets':assets,'scope':'Read-only native B20 Asset calls; raw supply and multiplier-adjusted UI supply are different concepts.'}
 
 class B20HistoryTests(unittest.TestCase):
+    def test_display_delta_keeps_full_financial_precision(self):
+        sample=record(core_item(103)['block'])
+        supply=123456789012345678901234567890123456789
+        raw={'total_supply_raw':supply,'decimals':8,'ui_multiplier':2*10**18,
+             'new_ui_multiplier':2*10**18,'effective_at':0,'total_supply_ui_raw':supply*2}
+        sample['assets'][0].update(normalize_asset_values(raw,TS))
+        page=bh.render_section([sample])
+        self.assertIn('1234567890123456789012345678901.23456789</code> token birimi',page)
     def setUp(self):
         self.d=TemporaryDirectory()
         self.addCleanup(self.d.cleanup)

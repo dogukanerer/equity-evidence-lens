@@ -75,6 +75,14 @@ class BaseHistoryTests(unittest.TestCase):
             self.assertEqual(len(history_from_site(root)),2)
             (root/'data/later.json').write_text('{"faked":true}')
             with self.assertRaisesRegex(EvidenceError,'HASH_MISMATCH'):history_from_site(root)
+    def test_valid_history_requires_manifest_digest(self):
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d);a,b=site(root)
+            # Even fully valid history must not bypass the integrity manifest.
+            (root/'data/history.json').write_bytes(stable_json({
+                'schema_version':SCHEMA,'chain_id':8453,'snapshots':[a,b]}))
+            with self.assertRaisesRegex(EvidenceError,'integrity fields'):
+                history_from_site(root)
     def test_check_only_never_network_or_changes(self):
         with tempfile.TemporaryDirectory() as d:
             root=Path(d);site(root)

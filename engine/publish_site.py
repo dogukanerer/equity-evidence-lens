@@ -35,6 +35,8 @@ def _date(value):
 
 
 def validate_live(snapshot):
+    if snapshot.get('chain_id') != 8453:
+        raise EvidenceError('Wrong chain')
     if snapshot.get("mode") != "LIVE_BASE_MAINNET_READ_ONLY":
         raise EvidenceError("PUBLIC_EXPORT_REFUSES_SYNTHETIC_OR_UNKNOWN_MODE")
     if snapshot.get("source_url") != BASE_ASSETS_SOURCE:
@@ -44,8 +46,10 @@ def validate_live(snapshot):
     captured = _date(snapshot.get("captured_at_utc"))
     if ts > captured or captured > datetime.now(timezone.utc).replace(microsecond=0) + timedelta(minutes=2):
         raise EvidenceError("Invalid captured/block time")
-    if not isinstance(block.get("number"), int) or block["number"] < 1:
+    if not isinstance(block.get("number"), int) or isinstance(block['number'], bool) or block["number"] < 1:
         raise EvidenceError("Bad block height")
+    if not isinstance(block.get('hash'), str) or not re.fullmatch(r'0x[0-9a-fA-F]{64}', block['hash']):
+        raise EvidenceError('Bad block hash')
     verified = {}
     for a in snapshot["assets"]:
         t = a["ticker"]
@@ -58,7 +62,9 @@ def validate_live(snapshot):
             raise EvidenceError("Bad runtime digest")
         raw = a.get("total_supply_raw")
         dec = a.get("decimals_reported")
-        if not isinstance(raw, str) or not raw.isdecimal() or len(raw) > 90 or not isinstance(dec, int) or not 0 <= dec <= 36:
+        if (not isinstance(raw, str) or not re.fullmatch(r'0|[1-9][0-9]{0,77}', raw)
+                or int(raw) >= 2**256 or not isinstance(dec, int)
+                or isinstance(dec, bool) or not 0 <= dec <= 36):
             raise EvidenceError("Bad supply data")
         size = a.get("code_bytes")
         if not isinstance(size, int) or size < 1:

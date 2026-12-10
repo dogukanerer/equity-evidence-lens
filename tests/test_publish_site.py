@@ -73,6 +73,30 @@ class PublicSiteTests(unittest.TestCase):
         with self.assertRaisesRegex(EvidenceError, "supply"):
             validate_live(a)
 
+    def test_uint256_and_canonical_supply_validation(self):
+        for raw in ('01', '１２３', str(2**256)):
+            with self.subTest(raw=raw):
+                a, _ = make_demo(); a = to_live(a, 1)
+                a['assets'][0]['total_supply_raw'] = raw
+                a['assets'][0]['decimals_reported'] = 0
+                a['assets'][0]['token_units_reported'] = str(int(raw))
+                with self.assertRaisesRegex(EvidenceError, 'supply'):
+                    validate_live(a)
+
+    def test_boolean_decimals_rejected(self):
+        a, _ = make_demo(); a = to_live(a, 1)
+        a['assets'][0].update(total_supply_raw='10', decimals_reported=True, token_units_reported='1')
+        with self.assertRaisesRegex(EvidenceError, 'supply'):
+            validate_live(a)
+
+    def test_direct_export_validation_checks_chain_and_hash(self):
+        for field, value in [('chain_id', 1), ('hash', 'not-a-block-hash')]:
+            with self.subTest(field=field):
+                a, _ = make_demo(); a = to_live(a, 1)
+                (a['block'] if field == 'hash' else a)[field] = value
+                with self.assertRaises(EvidenceError):
+                    validate_live(a)
+
     def test_inconsistent_units_fails(self):
         a, _ = make_demo()
         a = to_live(a, 1)

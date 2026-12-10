@@ -29,7 +29,11 @@ def transform(original):
     if 'git add index.html .nojekyll data/' not in original or 'actions/deploy-pages@v4' not in original:
         raise ValueError('WORKFLOW_PUBLISH_CONTRACT_CHANGED')
     updated=original
-    for anchor,new in ((VALIDATE_PROXY,VALIDATE_B20),(BUILD_EVENT,BUILD_B20),(ARTIFACT,NEW_ARTIFACT)):
+    anchors = [(VALIDATE_PROXY, VALIDATE_B20), (BUILD_EVENT, BUILD_B20)]
+    # The production packager owns the explicit B20 artifact list now.
+    if '        run: python scripts/build_site.py\n' not in updated:
+        anchors.append((ARTIFACT, NEW_ARTIFACT))
+    for anchor,new in anchors:
         if new in updated:
             if updated.count(new)!=1:
                 raise ValueError('DUPLICATE_B20_WORKFLOW_ANCHOR')

@@ -8,7 +8,7 @@ from __future__ import annotations
 
 import argparse
 from datetime import datetime, timezone
-from decimal import Decimal
+from decimal import Decimal, localcontext
 import hashlib
 import html
 import json
@@ -165,7 +165,9 @@ def compare(previous, current):
                     raise ValueError("Negative supply")
                 delta = str(curr-prev)
                 if prev > 0:
-                    pct = format((Decimal(curr-prev)/Decimal(prev))*Decimal(100), ".6f")
+                    with localcontext() as context:
+                        context.prec = 170
+                        pct = format((Decimal(curr-prev)/Decimal(prev))*Decimal(100), ".6f")
                 if curr != prev:
                     changes.append("RAW_TOTAL_SUPPLY_CHANGED")
             except (TypeError, ValueError, KeyError):

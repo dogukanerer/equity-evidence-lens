@@ -94,6 +94,8 @@ def validate_manifest(root):
     if not isinstance(hashes, dict):
         raise EvidenceError('Missing source hashes')
     required = {'earlier.json','later.json','comparison.json'}
+    if (root / 'data/history.json').exists():
+        required.add('history.json')
     if not required.issubset(hashes):
         raise EvidenceError('Missing baseline integrity fields')
     allowed = required | {'history.json'}
@@ -157,7 +159,8 @@ def capture_matured(*, transport=None, lag_blocks=32, now=None):
         raise EvidenceError('INCOMPLETE_NEW_SNAPSHOT_NO_PUBLICATION')
     # A shallow reorg or changed provider response cannot become a published record.
     again = rpc('base-mainnet', 'eth_getBlockByNumber', [tag, False], transport=transport)
-    if again['hash'].lower() != blockhash or parse_uint_hex(again['number']) != h:
+    if (again['hash'].lower() != blockhash or parse_uint_hex(again['number']) != h
+            or parse_uint_hex(again['timestamp']) != timestamp):
         raise EvidenceError('Block identity changed while collecting')
     full = {'schema_version':'equity-lens-2','mode':'LIVE_BASE_MAINNET_READ_ONLY',
             'captured_at_utc': observed.isoformat(), 'chain_id':8453,

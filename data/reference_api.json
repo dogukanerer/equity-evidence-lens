@@ -1,0 +1,56 @@
+{
+  "schema_version": "equity-reference-api-1",
+  "source_url": "https://api.coinbase.com/v1/tokenized-stocks",
+  "chain_id": 8453,
+  "status": "AVAILABLE",
+  "captured_at_utc": "2026-12-09T15:16:36+00:00",
+  "attempted_at_utc": "2026-12-09T15:16:36+00:00",
+  "pages_fetched": 5,
+  "assets": [
+    {
+      "ticker": "AAPLc",
+      "contract_address": "0xb200000000000000000000c2e324d24d7eecd1fb",
+      "status": "AVAILABLE",
+      "decimals": 8,
+      "total_supply_token_units": "5922.21160828",
+      "supply_field_present": true,
+      "supply_note": "Omitted supply can mean API default zero; null is not an observed RPC value.",
+      "multiplier": "1.0005003893019802",
+      "nav_reference_value": "352.89149481",
+      "nav_updated_at_utc": "2026-12-08T23:15:54+00:00",
+      "nav_currency": null
+    },
+    {
+      "ticker": "NVDAc",
+      "contract_address": "0xb20000000000000000000078ee7ce2fe4908108c",
+      "status": "AVAILABLE",
+      "decimals": 8,
+      "total_supply_token_units": "98693.00977077",
+      "supply_field_present": true,
+      "supply_note": "Omitted supply can mean API default zero; null is not an observed RPC value.",
+      "multiplier": "1.0005379395763694",
+      "nav_reference_value": "132.84092195",
+      "nav_updated_at_utc": "2026-12-09T15:13:50+00:00",
+      "nav_currency": null
+    },
+    {
+      "ticker": "TSLAc",
+      "contract_address": "0xb2000000000000000000001e800a7f5189430cd0",
+      "status": "AVAILABLE",
+      "decimals": 8,
+      "total_supply_token_units": "6525.66217298",
+      "supply_field_present": true,
+      "supply_note": "Omitted supply can mean API default zero; null is not an observed RPC value.",
+      "multiplier": "1",
+      "nav_reference_value": "358.753",
+      "nav_updated_at_utc": "2026-12-09T15:10:13+00:00",
+      "nav_currency": null
+    }
+  ],
+  "limitations": [
+    "API retrieval is not pinned to the RPC block; differences may reflect timing.",
+    "Supply is decimal-normalized token units, not reserve proof.",
+    "NAV is a reference value, not an execution price; currency is not supplied by this schema.",
+    "Missing NAV or timestamp is unavailable, never a usable zero price."
+  ]
+}

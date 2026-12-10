@@ -2,9 +2,17 @@ name: Equity Evidence - refresh and deploy
 
 on:
   workflow_dispatch:
+    inputs:
+      refresh_data:
+        description: Collect new evidence before deploying (false for a reviewed rollback)
+        type: boolean
+        default: true
   schedule:
     # 03:17 UTC daily = 06:17 Europe/Istanbul. May be delayed/skipped by GitHub.
     - cron: '17 3 * * *'
+
+permissions:
+  contents: read
 
 concurrency:
   group: equity-evidence-publishing
@@ -12,6 +20,8 @@ concurrency:
 
 jobs:
   refresh:
+    # Feature-branch dispatch must never publish or push to main.
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 12
     permissions:
@@ -19,6 +29,8 @@ jobs:
     steps:
       - name: Checkout site repository
         uses: actions/checkout@v4
+        with:
+          ref: main
       - name: Set up Python (standard library only)
         uses: actions/setup-python@v5
         with:
@@ -34,32 +46,34 @@ jobs:
       - name: Validate previous pinned B20 evidence (offline)
         run: python scripts/b20_history.py --check-only
       - name: Get verified read-only Base block and build public history
+        if: github.event_name == 'schedule' || inputs.refresh_data
         run: python scripts/refresh_site.py
       - name: Collect pinned proxy evidence and build review section
+        if: github.event_name == 'schedule' || inputs.refresh_data
         run: python scripts/proxy_monitor.py
       - name: Build evidence-based change review (offline; no RPC)
         run: python scripts/event_review.py
+        if: github.event_name == 'schedule' || inputs.refresh_data
       - name: Collect native B20 Asset evidence pinned to same Base block
         run: python scripts/b20_history.py
+        if: github.event_name == 'schedule' || inputs.refresh_data
+      - name: Collect optional official API reference
+        if: github.event_name == 'schedule' || inputs.refresh_data
+        run: python scripts/reference_api.py
+      - name: Validate and package complete production artifact
+        run: python scripts/build_site.py
       - name: Save complete history to default branch
+        if: github.event_name == 'schedule' || inputs.refresh_data
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add index.html .nojekyll data/
+          git add index.html .nojekyll data/earlier.json data/later.json data/comparison.json data/manifest.json data/history.json data/proxy_audit.json data/proxy_history.json data/proxy_manifest.json data/alerts.json data/alerts_manifest.json data/b20_latest.json data/b20_history.json data/b20_manifest.json data/reference_api.json
           if git diff --cached --quiet; then
             echo 'No new Base block; no content commit needed'
           else
             git commit -m 'data: append verified Base equity observation'
             git push origin HEAD:main
           fi
-      - name: Prepare only public website files
-        run: |
-          mkdir -p _site/data
-          cp index.html .nojekyll _site/
-          cp data/earlier.json data/later.json data/comparison.json data/manifest.json data/history.json _site/data/
-          cp data/proxy_audit.json data/proxy_history.json data/proxy_manifest.json _site/data/
-          cp data/alerts.json data/alerts_manifest.json _site/data/
-          cp data/b20_latest.json data/b20_history.json data/b20_manifest.json _site/data/
       - name: Upload GitHub Pages artifact
         uses: actions/upload-pages-artifact@v4
         with:
