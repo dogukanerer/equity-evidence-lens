@@ -1,15 +1,15 @@
 {
   "chain_id": 8453,
   "earlier_block": {
-    "block_timestamp_utc": "2026-12-10T09:14:38+00:00",
-    "hash": "0x8b4212596671d53cfd84834613f719303f4f39a39da230d82663d655712131a0",
-    "number": 68518516
-  },
-  "interpretation": "Two observations only; not security certification or investment advice.",
-  "later_block": {
     "block_timestamp_utc": "2026-12-10T18:24:24+00:00",
     "hash": "0x556560f975560917220706c4650a5eaee89988474b051860d5f170126a196186",
     "number": 68683444
+  },
+  "interpretation": "Two observations only; not security certification or investment advice.",
+  "later_block": {
+    "block_timestamp_utc": "2026-12-11T19:43:22+00:00",
+    "hash": "0xd441600519c7c656d919cc7a83aec10a6b20c35e93be22412773500326cf47fa",
+    "number": 69139133
   },
   "results": [
     {
@@ -17,8 +17,8 @@
       "changes": [
         "RAW_TOTAL_SUPPLY_CHANGED"
       ],
-      "raw_supply_delta": "6696649066",
-      "raw_supply_pct_change": "1.083060",
+      "raw_supply_delta": "90854537334",
+      "raw_supply_pct_change": "14.536615",
       "status": "CHANGE_REVIEW",
       "ticker": "AAPLc"
     },
@@ -27,8 +27,8 @@
       "changes": [
         "RAW_TOTAL_SUPPLY_CHANGED"
       ],
-      "raw_supply_delta": "505727948895",
-      "raw_supply_pct_change": "4.986101",
+      "raw_supply_delta": "153617363167",
+      "raw_supply_pct_change": "1.442622",
       "status": "CHANGE_REVIEW",
       "ticker": "NVDAc"
     },
@@ -37,8 +37,8 @@
       "changes": [
         "RAW_TOTAL_SUPPLY_CHANGED"
       ],
-      "raw_supply_delta": "1511471271",
-      "raw_supply_pct_change": "0.230741",
+      "raw_supply_delta": "7164213975",
+      "raw_supply_pct_change": "1.091172",
       "status": "CHANGE_REVIEW",
       "ticker": "TSLAc"
     }
