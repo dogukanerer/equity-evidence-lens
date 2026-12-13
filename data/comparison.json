@@ -1,45 +1,39 @@
 {
   "chain_id": 8453,
   "earlier_block": {
-    "block_timestamp_utc": "2026-12-11T19:43:22+00:00",
-    "hash": "0xd441600519c7c656d919cc7a83aec10a6b20c35e93be22412773500326cf47fa",
-    "number": 69139133
-  },
-  "interpretation": "Two observations only; not security certification or investment advice.",
-  "later_block": {
     "block_timestamp_utc": "2026-12-12T18:24:18+00:00",
     "hash": "0x33d82e9f5124007cb5923a446568eed3b8b4c41a86f9f4769308dd7785331c65",
     "number": 69547412
   },
+  "interpretation": "Two observations only; not security certification or investment advice.",
+  "later_block": {
+    "block_timestamp_utc": "2026-12-13T17:54:02+00:00",
+    "hash": "0xa82b98cbaf42349465e0f81ceea1e97970e5591c7ab1354ab642109aae73d015",
+    "number": 69970333
+  },
   "results": [
     {
       "address": "0xb200000000000000000000C2e324d24d7eEcd1fb",
-      "changes": [
-        "RAW_TOTAL_SUPPLY_CHANGED"
-      ],
-      "raw_supply_delta": "15292347867",
-      "raw_supply_pct_change": "2.136223",
-      "status": "CHANGE_REVIEW",
+      "changes": [],
+      "raw_supply_delta": "0",
+      "raw_supply_pct_change": "0.000000",
+      "status": "NO_CHANGE_AT_SAMPLED_BLOCKS",
       "ticker": "AAPLc"
     },
     {
       "address": "0xb20000000000000000000078ee7ce2fE4908108C",
-      "changes": [
-        "RAW_TOTAL_SUPPLY_CHANGED"
-      ],
-      "raw_supply_delta": "-12693171840",
-      "raw_supply_pct_change": "-0.117507",
-      "status": "CHANGE_REVIEW",
+      "changes": [],
+      "raw_supply_delta": "0",
+      "raw_supply_pct_change": "0.000000",
+      "status": "NO_CHANGE_AT_SAMPLED_BLOCKS",
       "ticker": "NVDAc"
     },
     {
       "address": "0xb2000000000000000000001e800a7f5189430cD0",
-      "changes": [
-        "RAW_TOTAL_SUPPLY_CHANGED"
-      ],
-      "raw_supply_delta": "1596352513",
-      "raw_supply_pct_change": "0.240514",
-      "status": "CHANGE_REVIEW",
+      "changes": [],
+      "raw_supply_delta": "0",
+      "raw_supply_pct_change": "0.000000",
+      "status": "NO_CHANGE_AT_SAMPLED_BLOCKS",
       "ticker": "TSLAc"
     }
   ],

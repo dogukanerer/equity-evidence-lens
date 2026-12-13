@@ -3,8 +3,8 @@
   "source_url": "https://api.coinbase.com/v1/tokenized-stocks",
   "chain_id": 8453,
   "status": "AVAILABLE",
-  "captured_at_utc": "2026-12-12T18:24:27+00:00",
-  "attempted_at_utc": "2026-12-12T18:24:27+00:00",
+  "captured_at_utc": "2026-12-13T17:54:10+00:00",
+  "attempted_at_utc": "2026-12-13T17:54:10+00:00",
   "pages_fetched": 5,
   "assets": [
     {
