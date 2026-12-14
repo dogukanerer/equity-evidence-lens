@@ -68,12 +68,12 @@
     }
   ],
   "block": {
-    "block_timestamp_utc": "2026-12-13T17:54:02+00:00",
-    "hash": "0xa82b98cbaf42349465e0f81ceea1e97970e5591c7ab1354ab642109aae73d015",
-    "number": 69970333
+    "block_timestamp_utc": "2026-12-14T19:28:22+00:00",
+    "hash": "0x2e5cf70be0e0cf3f58fecf4da3881259ac8f49a97d0b905a73bd22979443a33c",
+    "number": 70430633
   },
   "chain_id": 8453,
-  "collected_at_utc": "2026-12-13T17:54:08.893436+00:00",
+  "collected_at_utc": "2026-12-14T19:28:29.895336+00:00",
   "limitations": [
     "ERC-1967 slots and exact ERC-1167 runtime cover ONLY a subset of proxy architectures.",
     "Empty admin slot does NOT prove absent upgrade or owner powers.",

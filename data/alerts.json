@@ -1,10 +1,85 @@
 {
-  "base_latest_block": 69970333,
-  "base_observation_count": 33,
+  "base_latest_block": 70430633,
+  "base_observation_count": 34,
   "chain_id": 8453,
   "disclaimer": "Changes are observed differences between verified sampled blocks, not proof of the transaction, exact event block, intent, privilege, exploit, investment safety, token rights, or airdrop eligibility. Changes occurring and reversing between samples may be missed.",
-  "event_count": 70,
+  "event_count": 73,
   "events": [
+    {
+      "address": "0xb200000000000000000000C2e324d24d7eEcd1fb",
+      "current": {
+        "decimals": 8,
+        "raw": "747743339150",
+        "units": "7477.4333915"
+      },
+      "event_id": "a3f4136d9b177b56733ebcb0",
+      "field": "total_supply_raw",
+      "from_block": 69970333,
+      "from_block_hash": "0xa82b98cbaf42349465e0f81ceea1e97970e5591c7ab1354ab642109aae73d015",
+      "kind": "REPORTED_SUPPLY_INCREASED",
+      "label": "MANUAL_REVIEW",
+      "limitation": "Only sampled values; event timing, cause and intervening changes are unknown.",
+      "meaning": "Contract-reported totalSupply differs between sampled blocks. This does not prove issuance, redemption, underlying stock ownership or a security incident.",
+      "previous": {
+        "decimals": 8,
+        "raw": "731151641460",
+        "units": "7311.5164146"
+      },
+      "scope": "token",
+      "ticker": "AAPLc",
+      "to_block": 70430633,
+      "to_block_hash": "0x2e5cf70be0e0cf3f58fecf4da3881259ac8f49a97d0b905a73bd22979443a33c"
+    },
+    {
+      "address": "0xb20000000000000000000078ee7ce2fE4908108C",
+      "current": {
+        "decimals": 8,
+        "raw": "11169901332655",
+        "units": "111699.01332655"
+      },
+      "event_id": "52e28cda435b25f23ac1e99a",
+      "field": "total_supply_raw",
+      "from_block": 69970333,
+      "from_block_hash": "0xa82b98cbaf42349465e0f81ceea1e97970e5591c7ab1354ab642109aae73d015",
+      "kind": "REPORTED_SUPPLY_INCREASED",
+      "label": "MANUAL_REVIEW",
+      "limitation": "Only sampled values; event timing, cause and intervening changes are unknown.",
+      "meaning": "Contract-reported totalSupply differs between sampled blocks. This does not prove issuance, redemption, underlying stock ownership or a security incident.",
+      "previous": {
+        "decimals": 8,
+        "raw": "10789406016155",
+        "units": "107894.06016155"
+      },
+      "scope": "token",
+      "ticker": "NVDAc",
+      "to_block": 70430633,
+      "to_block_hash": "0x2e5cf70be0e0cf3f58fecf4da3881259ac8f49a97d0b905a73bd22979443a33c"
+    },
+    {
+      "address": "0xb2000000000000000000001e800a7f5189430cD0",
+      "current": {
+        "decimals": 8,
+        "raw": "668948019284",
+        "units": "6689.48019284"
+      },
+      "event_id": "8f4dfb275af8d4ff86f87ff1",
+      "field": "total_supply_raw",
+      "from_block": 69970333,
+      "from_block_hash": "0xa82b98cbaf42349465e0f81ceea1e97970e5591c7ab1354ab642109aae73d015",
+      "kind": "REPORTED_SUPPLY_INCREASED",
+      "label": "MANUAL_REVIEW",
+      "limitation": "Only sampled values; event timing, cause and intervening changes are unknown.",
+      "meaning": "Contract-reported totalSupply differs between sampled blocks. This does not prove issuance, redemption, underlying stock ownership or a security incident.",
+      "previous": {
+        "decimals": 8,
+        "raw": "665322197625",
+        "units": "6653.22197625"
+      },
+      "scope": "token",
+      "ticker": "TSLAc",
+      "to_block": 70430633,
+      "to_block_hash": "0x2e5cf70be0e0cf3f58fecf4da3881259ac8f49a97d0b905a73bd22979443a33c"
+    },
     {
       "address": "0xb200000000000000000000C2e324d24d7eEcd1fb",
       "current": {
@@ -1758,13 +1833,13 @@
   ],
   "mode": "OFFLINE_VERIFIED_SAMPLE_COMPARISON_NO_TRADES",
   "proxy_currently_conflicting_indicators": [],
-  "proxy_latest_block": 69970333,
-  "proxy_observation_count": 30,
+  "proxy_latest_block": 70430633,
+  "proxy_observation_count": 31,
   "schema_version": "equity-lens-change-review-1",
   "source_sha256": {
-    "history.json": "f98acf9b996868abfd09a8ba8b94d5db804778d7e1ddd0666b376947f82614b3",
-    "manifest.json": "13139992d86c5ac64ce31a65a361a28e63c87e491e3616ee3adf8223c537698f",
-    "proxy_history.json": "6f1ca2aa09bd675d1f0d8eb231bccf169afd57407aea8ae80df3c998e2dcf32f",
-    "proxy_manifest.json": "3b831dce376a1c32e8044933dbaac082f8c030c174ef1d40ed3e2d76e3ba703a"
+    "history.json": "3b292dd9c34ad5d292c4b628c11dda879597be1694d9527793f0892ac5a9dcd0",
+    "manifest.json": "96bcff4a350a2f51a41f706222271d8197e7a904b79d0fc60acdcc7ce981088a",
+    "proxy_history.json": "67d9850eb32a7898715f9545cee63f23fed71d5b311313b7195314b173681df2",
+    "proxy_manifest.json": "ff55f0d0306e05e30e8be97ada22ec95ad69e02180567f3ff9b32306e44bb4b5"
   }
 }
