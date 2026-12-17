@@ -7,8 +7,8 @@
       "decimals_reported": 8,
       "status": "READ_OK",
       "ticker": "AAPLc",
-      "token_units_reported": "7492.42588943",
-      "total_supply_raw": "749242588943"
+      "token_units_reported": "7772.79701975",
+      "total_supply_raw": "777279701975"
     },
     {
       "address": "0xb20000000000000000000078ee7ce2fE4908108C",
@@ -17,8 +17,8 @@
       "decimals_reported": 8,
       "status": "READ_OK",
       "ticker": "NVDAc",
-      "token_units_reported": "120298.38738266",
-      "total_supply_raw": "12029838738266"
+      "token_units_reported": "118614.29332387",
+      "total_supply_raw": "11861429332387"
     },
     {
       "address": "0xb2000000000000000000001e800a7f5189430cD0",
@@ -27,16 +27,16 @@
       "decimals_reported": 8,
       "status": "READ_OK",
       "ticker": "TSLAc",
-      "token_units_reported": "6355.46185138",
-      "total_supply_raw": "635546185138"
+      "token_units_reported": "6621.72774916",
+      "total_supply_raw": "662172774916"
     }
   ],
   "block": {
-    "block_timestamp_utc": "2026-12-16T14:29:38+00:00",
-    "hash": "0x05d4a233235e665aa55bca00c450909f44d55e5aacb8e0ad6dc04da7e021bead",
-    "number": 71205013
+    "block_timestamp_utc": "2026-12-17T09:58:04+00:00",
+    "hash": "0x159125f799147012878b56c19508b005bad5d707ecb9843ec12874508cfe6464",
+    "number": 71555544
   },
-  "captured_at_utc": "2026-12-16T14:29:44.733675+00:00",
+  "captured_at_utc": "2026-12-17T09:58:10.995036+00:00",
   "chain_id": 8453,
   "mode": "LIVE_BASE_MAINNET_READ_ONLY",
   "schema_version": "equity-lens-public-snapshot-1",

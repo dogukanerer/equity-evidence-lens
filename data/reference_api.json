@@ -3,8 +3,8 @@
   "source_url": "https://api.coinbase.com/v1/tokenized-stocks",
   "chain_id": 8453,
   "status": "AVAILABLE",
-  "captured_at_utc": "2026-12-16T14:29:49+00:00",
-  "attempted_at_utc": "2026-12-16T14:29:49+00:00",
+  "captured_at_utc": "2026-12-17T09:58:16+00:00",
+  "attempted_at_utc": "2026-12-17T09:58:16+00:00",
   "pages_fetched": 6,
   "assets": [
     {
@@ -12,12 +12,12 @@
       "contract_address": "0xb200000000000000000000c2e324d24d7eecd1fb",
       "status": "AVAILABLE",
       "decimals": 8,
-      "total_supply_token_units": "7492.42588943",
+      "total_supply_token_units": "7772.79701975",
       "supply_field_present": true,
       "supply_note": "Omitted supply can mean API default zero; null is not an observed RPC value.",
       "multiplier": "1.0005003893019802",
-      "nav_reference_value": "327.45977541",
-      "nav_updated_at_utc": "2026-12-16T14:05:55+00:00",
+      "nav_reference_value": "328.49430482",
+      "nav_updated_at_utc": "2026-12-17T02:14:19+00:00",
       "nav_currency": null
     },
     {
@@ -25,12 +25,12 @@
       "contract_address": "0xb20000000000000000000078ee7ce2fe4908108c",
       "status": "AVAILABLE",
       "decimals": 8,
-      "total_supply_token_units": "120298.38738266",
+      "total_supply_token_units": "118614.29332387",
       "supply_field_present": true,
       "supply_note": "Omitted supply can mean API default zero; null is not an observed RPC value.",
       "multiplier": "1.0005379395763694",
-      "nav_reference_value": "121.97057752",
-      "nav_updated_at_utc": "2026-12-16T14:28:19+00:00",
+      "nav_reference_value": "129.48461745",
+      "nav_updated_at_utc": "2026-12-17T09:33:02+00:00",
       "nav_currency": null
     },
     {
@@ -38,12 +38,12 @@
       "contract_address": "0xb2000000000000000000001e800a7f5189430cd0",
       "status": "AVAILABLE",
       "decimals": 8,
-      "total_supply_token_units": "6355.46185138",
+      "total_supply_token_units": "6621.72774916",
       "supply_field_present": true,
       "supply_note": "Omitted supply can mean API default zero; null is not an observed RPC value.",
       "multiplier": "1",
-      "nav_reference_value": "372.089",
-      "nav_updated_at_utc": "2026-12-16T13:59:43+00:00",
+      "nav_reference_value": "375.65",
+      "nav_updated_at_utc": "2026-12-17T09:55:40+00:00",
       "nav_currency": null
     }
   ],

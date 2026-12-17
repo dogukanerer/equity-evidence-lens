@@ -1,11 +1,11 @@
 {
   "chain_id": 8453,
   "files_sha256": {
-    "alerts.json": "bdb68a4da6075d52b62b35369746dbdc4209f62109da87d3d4cf3a092645d5cb",
-    "history.json": "b1e11abd6628df0e3986d133787b0f9a67fb1ea60c981a82a89e43df78f2219e",
-    "manifest.json": "99ebdb15542d6d90ba2cb7128bd264f1652260c7a8224bd7f1036e7c67b93a86",
-    "proxy_history.json": "eae71dfb65408129149c4801edd65747a9b5cbd431db6c4528e887e167b3de57",
-    "proxy_manifest.json": "e100efcefd8356bc1008c5eea0108b8a0e703d25bddc5ebbc56788f50918b1a9"
+    "alerts.json": "3b804821d99806a72e3f89363a8a559a5f7c90f4566cfd201e09b6c9796a42d7",
+    "history.json": "e1bb41ba8d52af12bc878be9e205a9d4b41273de56f0717a917c81ffa5174832",
+    "manifest.json": "4b789a682ec102556e59a07c2094e13fe15105e8c4f532a888359300566e880f",
+    "proxy_history.json": "535e660c8a0ace45338a76aa71ee6fba1d0816d34fbc4290a50e7d01f3b1ed1b",
+    "proxy_manifest.json": "28a99280ee942f02b8262b16ceab4c90d8c6d0462cb13b3ed78658682af67b9f"
   },
   "note": "Only source-file consistency. Not cryptographic proof of EVM state.",
   "schema_version": "equity-lens-change-review-manifest-1"
