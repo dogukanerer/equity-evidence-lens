@@ -1858,6 +1858,64 @@
       "mode": "LIVE_BASE_MAINNET_READ_ONLY",
       "schema_version": "equity-lens-b20-snapshot-1",
       "scope": "Read-only native B20 Asset calls; raw supply and multiplier-adjusted UI supply are different concepts."
+    },
+    {
+      "assets": [
+        {
+          "address": "0xb200000000000000000000C2e324d24d7eEcd1fb",
+          "change_classification": "NO_LIVE_PENDING_UI_MULTIPLIER",
+          "decimals": 8,
+          "effective_at_unix": 0,
+          "new_ui_multiplier_wad": "1000500389301980219",
+          "pending_multiplier_update": false,
+          "raw_supply_units": "7772.79701975",
+          "ticker": "AAPLc",
+          "total_supply_raw": "777279701975",
+          "total_supply_ui_raw": "777668644422",
+          "ui_adjusted_supply_units": "7776.68644422",
+          "ui_multiplier_factor": "1.000500389301980219",
+          "ui_multiplier_wad": "1000500389301980219"
+        },
+        {
+          "address": "0xb20000000000000000000078ee7ce2fE4908108C",
+          "change_classification": "NO_LIVE_PENDING_UI_MULTIPLIER",
+          "decimals": 8,
+          "effective_at_unix": 0,
+          "new_ui_multiplier_wad": "1000537939576369481",
+          "pending_multiplier_update": false,
+          "raw_supply_units": "109560.16389872",
+          "ticker": "NVDAc",
+          "total_supply_raw": "10956016389872",
+          "total_supply_ui_raw": "10961910064687",
+          "ui_adjusted_supply_units": "109619.10064687",
+          "ui_multiplier_factor": "1.000537939576369481",
+          "ui_multiplier_wad": "1000537939576369481"
+        },
+        {
+          "address": "0xb2000000000000000000001e800a7f5189430cD0",
+          "change_classification": "NO_LIVE_PENDING_UI_MULTIPLIER",
+          "decimals": 8,
+          "effective_at_unix": 0,
+          "new_ui_multiplier_wad": "1000000000000000000",
+          "pending_multiplier_update": false,
+          "raw_supply_units": "6668.49890608",
+          "ticker": "TSLAc",
+          "total_supply_raw": "666849890608",
+          "total_supply_ui_raw": "666849890608",
+          "ui_adjusted_supply_units": "6668.49890608",
+          "ui_multiplier_factor": "1",
+          "ui_multiplier_wad": "1000000000000000000"
+        }
+      ],
+      "block": {
+        "hash": "0x80989f34c3badc3c1f924dd8b778abd65e605210d83e9c2bff4717efa48ec6a6",
+        "number": 72408126,
+        "timestamp_utc": "2026-12-19T09:20:00+00:00"
+      },
+      "chain_id": 8453,
+      "mode": "LIVE_BASE_MAINNET_READ_ONLY",
+      "schema_version": "equity-lens-b20-snapshot-1",
+      "scope": "Read-only native B20 Asset calls; raw supply and multiplier-adjusted UI supply are different concepts."
     }
   ]
 }

@@ -3,8 +3,8 @@
   "source_url": "https://api.coinbase.com/v1/tokenized-stocks",
   "chain_id": 8453,
   "status": "AVAILABLE",
-  "captured_at_utc": "2026-12-17T09:58:16+00:00",
-  "attempted_at_utc": "2026-12-17T09:58:16+00:00",
+  "captured_at_utc": "2026-12-19T09:20:12+00:00",
+  "attempted_at_utc": "2026-12-19T09:20:12+00:00",
   "pages_fetched": 6,
   "assets": [
     {
@@ -16,8 +16,8 @@
       "supply_field_present": true,
       "supply_note": "Omitted supply can mean API default zero; null is not an observed RPC value.",
       "multiplier": "1.0005003893019802",
-      "nav_reference_value": "328.49430482",
-      "nav_updated_at_utc": "2026-12-17T02:14:19+00:00",
+      "nav_reference_value": "337.95652524",
+      "nav_updated_at_utc": "2026-12-18T16:28:24+00:00",
       "nav_currency": null
     },
     {
@@ -25,12 +25,12 @@
       "contract_address": "0xb20000000000000000000078ee7ce2fe4908108c",
       "status": "AVAILABLE",
       "decimals": 8,
-      "total_supply_token_units": "118614.29332387",
+      "total_supply_token_units": "109560.16389872",
       "supply_field_present": true,
       "supply_note": "Omitted supply can mean API default zero; null is not an observed RPC value.",
       "multiplier": "1.0005379395763694",
-      "nav_reference_value": "129.48461745",
-      "nav_updated_at_utc": "2026-12-17T09:33:02+00:00",
+      "nav_reference_value": "142.02090759",
+      "nav_updated_at_utc": "2026-12-19T00:53:25+00:00",
       "nav_currency": null
     },
     {
@@ -38,12 +38,12 @@
       "contract_address": "0xb2000000000000000000001e800a7f5189430cd0",
       "status": "AVAILABLE",
       "decimals": 8,
-      "total_supply_token_units": "6621.72774916",
+      "total_supply_token_units": "6668.49890608",
       "supply_field_present": true,
       "supply_note": "Omitted supply can mean API default zero; null is not an observed RPC value.",
       "multiplier": "1",
-      "nav_reference_value": "375.65",
-      "nav_updated_at_utc": "2026-12-17T09:55:40+00:00",
+      "nav_reference_value": "393.298",
+      "nav_updated_at_utc": "2026-12-18T20:55:21+00:00",
       "nav_currency": null
     }
   ],
