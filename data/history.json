@@ -1674,6 +1674,50 @@
       "mode": "LIVE_BASE_MAINNET_READ_ONLY",
       "schema_version": "equity-lens-public-snapshot-1",
       "source_url": "https://www.base.org/assets"
+    },
+    {
+      "assets": [
+        {
+          "address": "0xb200000000000000000000C2e324d24d7eEcd1fb",
+          "code_bytes": 1,
+          "code_sha256": "4d4d75d742863ab9656f3d5f76dff8589c3922e95a24ea6812157ffe4aaa3b6b",
+          "decimals_reported": 8,
+          "status": "READ_OK",
+          "ticker": "AAPLc",
+          "token_units_reported": "7772.79701975",
+          "total_supply_raw": "777279701975"
+        },
+        {
+          "address": "0xb20000000000000000000078ee7ce2fE4908108C",
+          "code_bytes": 1,
+          "code_sha256": "4d4d75d742863ab9656f3d5f76dff8589c3922e95a24ea6812157ffe4aaa3b6b",
+          "decimals_reported": 8,
+          "status": "READ_OK",
+          "ticker": "NVDAc",
+          "token_units_reported": "109560.16389872",
+          "total_supply_raw": "10956016389872"
+        },
+        {
+          "address": "0xb2000000000000000000001e800a7f5189430cD0",
+          "code_bytes": 1,
+          "code_sha256": "4d4d75d742863ab9656f3d5f76dff8589c3922e95a24ea6812157ffe4aaa3b6b",
+          "decimals_reported": 8,
+          "status": "READ_OK",
+          "ticker": "TSLAc",
+          "token_units_reported": "6668.49890608",
+          "total_supply_raw": "666849890608"
+        }
+      ],
+      "block": {
+        "block_timestamp_utc": "2026-12-20T09:28:53+00:00",
+        "hash": "0x302db7909fd6b63ffe7e9db7949712a5f5a2458a852305a89f5e3cc35687cea6",
+        "number": 72842791
+      },
+      "captured_at_utc": "2026-12-20T09:29:00.131878+00:00",
+      "chain_id": 8453,
+      "mode": "LIVE_BASE_MAINNET_READ_ONLY",
+      "schema_version": "equity-lens-public-snapshot-1",
+      "source_url": "https://www.base.org/assets"
     }
   ],
   "source_url": "https://www.base.org/assets"

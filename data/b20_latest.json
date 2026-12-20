@@ -47,9 +47,9 @@
     }
   ],
   "block": {
-    "hash": "0x80989f34c3badc3c1f924dd8b778abd65e605210d83e9c2bff4717efa48ec6a6",
-    "number": 72408126,
-    "timestamp_utc": "2026-12-19T09:20:00+00:00"
+    "hash": "0x302db7909fd6b63ffe7e9db7949712a5f5a2458a852305a89f5e3cc35687cea6",
+    "number": 72842791,
+    "timestamp_utc": "2026-12-20T09:28:53+00:00"
   },
   "chain_id": 8453,
   "mode": "LIVE_BASE_MAINNET_READ_ONLY",
