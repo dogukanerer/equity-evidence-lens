@@ -37,19 +37,19 @@
       "effective_at_unix": 0,
       "new_ui_multiplier_wad": "1000000000000000000",
       "pending_multiplier_update": false,
-      "raw_supply_units": "6620.10310703",
+      "raw_supply_units": "6628.77533052",
       "ticker": "TSLAc",
-      "total_supply_raw": "662010310703",
-      "total_supply_ui_raw": "662010310703",
-      "ui_adjusted_supply_units": "6620.10310703",
+      "total_supply_raw": "662877533052",
+      "total_supply_ui_raw": "662877533052",
+      "ui_adjusted_supply_units": "6628.77533052",
       "ui_multiplier_factor": "1",
       "ui_multiplier_wad": "1000000000000000000"
     }
   ],
   "block": {
-    "hash": "0xdc0c6626be6ae7c4c589e94194b426b19ab1c48e1f1f75f34eb7a2a6900f8955",
-    "number": 74589721,
-    "timestamp_utc": "2026-12-24T10:31:59+00:00"
+    "hash": "0x74278af01a689c10e06ee10bf696b57ce080248aa0b05013ca52d96862910e98",
+    "number": 75024624,
+    "timestamp_utc": "2026-12-25T10:41:40+00:00"
   },
   "chain_id": 8453,
   "mode": "LIVE_BASE_MAINNET_READ_ONLY",

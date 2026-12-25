@@ -3,8 +3,8 @@
   "source_url": "https://api.coinbase.com/v1/tokenized-stocks",
   "chain_id": 8453,
   "status": "AVAILABLE",
-  "captured_at_utc": "2026-12-24T10:32:12+00:00",
-  "attempted_at_utc": "2026-12-24T10:32:12+00:00",
+  "captured_at_utc": "2026-12-25T10:41:53+00:00",
+  "attempted_at_utc": "2026-12-25T10:41:53+00:00",
   "pages_fetched": 6,
   "assets": [
     {
@@ -16,8 +16,8 @@
       "supply_field_present": true,
       "supply_note": "Omitted supply can mean API default zero; null is not an observed RPC value.",
       "multiplier": "1.0005003893019802",
-      "nav_reference_value": "342.31520519",
-      "nav_updated_at_utc": "2026-12-23T13:24:47+00:00",
+      "nav_reference_value": "345.61535573",
+      "nav_updated_at_utc": "2026-12-24T17:55:33+00:00",
       "nav_currency": null
     },
     {
@@ -29,8 +29,8 @@
       "supply_field_present": true,
       "supply_note": "Omitted supply can mean API default zero; null is not an observed RPC value.",
       "multiplier": "1.00125056733618",
-      "nav_reference_value": "140.25017321",
-      "nav_updated_at_utc": "2026-12-24T09:31:16+00:00",
+      "nav_reference_value": "141.26641751",
+      "nav_updated_at_utc": "2026-12-24T20:38:39+00:00",
       "nav_currency": null
     },
     {
@@ -38,12 +38,12 @@
       "contract_address": "0xb2000000000000000000001e800a7f5189430cd0",
       "status": "AVAILABLE",
       "decimals": 8,
-      "total_supply_token_units": "6620.10310703",
+      "total_supply_token_units": "6628.77533052",
       "supply_field_present": true,
       "supply_note": "Omitted supply can mean API default zero; null is not an observed RPC value.",
       "multiplier": "1",
-      "nav_reference_value": "394.86694819",
-      "nav_updated_at_utc": "2026-12-24T04:07:56+00:00",
+      "nav_reference_value": "392.15999999",
+      "nav_updated_at_utc": "2026-12-24T19:55:29+00:00",
       "nav_currency": null
     }
   ],
