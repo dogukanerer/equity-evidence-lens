@@ -27,16 +27,16 @@
       "decimals_reported": 8,
       "status": "READ_OK",
       "ticker": "TSLAc",
-      "token_units_reported": "6620.10310703",
-      "total_supply_raw": "662010310703"
+      "token_units_reported": "6628.77533052",
+      "total_supply_raw": "662877533052"
     }
   ],
   "block": {
-    "block_timestamp_utc": "2026-12-24T10:31:59+00:00",
-    "hash": "0xdc0c6626be6ae7c4c589e94194b426b19ab1c48e1f1f75f34eb7a2a6900f8955",
-    "number": 74589721
+    "block_timestamp_utc": "2026-12-25T10:41:40+00:00",
+    "hash": "0x74278af01a689c10e06ee10bf696b57ce080248aa0b05013ca52d96862910e98",
+    "number": 75024624
   },
-  "captured_at_utc": "2026-12-24T10:32:06.388092+00:00",
+  "captured_at_utc": "2026-12-25T10:41:46.916659+00:00",
   "chain_id": 8453,
   "mode": "LIVE_BASE_MAINNET_READ_ONLY",
   "schema_version": "equity-lens-public-snapshot-1",
