@@ -1,10 +1,10 @@
 {
   "chain_id": 8453,
   "files_sha256": {
-    "comparison.json": "ea11086c5fc9e6a9fe3c0169610d7ddbf8fbbc65e7a6124007b669ad1bb3a15f",
-    "earlier.json": "1313cd9a9c2e781aebb6ec8debf9386fb5b97d0343dbd7b455982457983f98b4",
-    "history.json": "49f0749a792e76f447dd00d0d119fd18c1e016d5fb336c1a1de393c988dac54f",
-    "later.json": "28218d5a1a7b25a1123738e0620d6a7db40f86a7ab78d4f503d5ff2b3d99c76f"
+    "comparison.json": "0abafca82b98951603990516654d0d0fcad18a91567c59c8b3f00d5752ca7917",
+    "earlier.json": "28218d5a1a7b25a1123738e0620d6a7db40f86a7ab78d4f503d5ff2b3d99c76f",
+    "history.json": "5772fc397022aeb8341b760fa050a834d7ff123a4f0c71ee387955cbdeb60faa",
+    "later.json": "0b5a3c763f98a7bf6d761b307bd388345c11ec128a4f74872cda54284ed75b5f"
   },
   "schema_version": "equity-lens-public-manifest-1",
   "scope": "Sanitized, public read-only Base observations; SHA256 is file integrity, not state proof."

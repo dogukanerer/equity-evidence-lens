@@ -1,6 +1,6 @@
 {
-  "base_latest_block": 75447115,
-  "base_observation_count": 45,
+  "base_latest_block": 75883580,
+  "base_observation_count": 46,
   "chain_id": 8453,
   "disclaimer": "Changes are observed differences between verified sampled blocks, not proof of the transaction, exact event block, intent, privilege, exploit, investment safety, token rights, or airdrop eligibility. Changes occurring and reversing between samples may be missed.",
   "event_count": 92,
@@ -2308,13 +2308,13 @@
   ],
   "mode": "OFFLINE_VERIFIED_SAMPLE_COMPARISON_NO_TRADES",
   "proxy_currently_conflicting_indicators": [],
-  "proxy_latest_block": 75447115,
-  "proxy_observation_count": 42,
+  "proxy_latest_block": 75883580,
+  "proxy_observation_count": 43,
   "schema_version": "equity-lens-change-review-1",
   "source_sha256": {
-    "history.json": "49f0749a792e76f447dd00d0d119fd18c1e016d5fb336c1a1de393c988dac54f",
-    "manifest.json": "a19974b49f4b20df882b9abf8b3e07dfc4b0fb3c647b93995fc71eb07999ab6b",
-    "proxy_history.json": "22d37ffa042bc98bc16d9367e8f01dba6b222841e3c66517a6eb254ddd811d26",
-    "proxy_manifest.json": "eba32cae0f8ac8d8dff5bc8dc065100d59525ca9b5dc446f5a32ce967fe0e382"
+    "history.json": "5772fc397022aeb8341b760fa050a834d7ff123a4f0c71ee387955cbdeb60faa",
+    "manifest.json": "64adaabf15efcbf989ebe452262f1aa46f54a75613da616950be307226292723",
+    "proxy_history.json": "47296e28b06ee020753e6be52864208f41a08aac0c7305aa296b1da6a2879790",
+    "proxy_manifest.json": "60d92d552323af6b3ec2483e62553a1e8ae3642b74155ca82e2081c35ee87544"
   }
 }

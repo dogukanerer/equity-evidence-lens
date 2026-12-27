@@ -32,11 +32,11 @@
     }
   ],
   "block": {
-    "block_timestamp_utc": "2026-12-25T10:41:40+00:00",
-    "hash": "0x74278af01a689c10e06ee10bf696b57ce080248aa0b05013ca52d96862910e98",
-    "number": 75024624
+    "block_timestamp_utc": "2026-12-26T10:09:58+00:00",
+    "hash": "0x742b16ac75b547c82eafe804ca78636fc44c64a1b29a9ce90c10a8640568043c",
+    "number": 75447115
   },
-  "captured_at_utc": "2026-12-25T10:41:46.916659+00:00",
+  "captured_at_utc": "2026-12-26T10:10:05.127687+00:00",
   "chain_id": 8453,
   "mode": "LIVE_BASE_MAINNET_READ_ONLY",
   "schema_version": "equity-lens-public-snapshot-1",
