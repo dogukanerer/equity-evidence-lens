@@ -1,10 +1,35 @@
 {
-  "base_latest_block": 75883580,
-  "base_observation_count": 46,
+  "base_latest_block": 76338611,
+  "base_observation_count": 47,
   "chain_id": 8453,
   "disclaimer": "Changes are observed differences between verified sampled blocks, not proof of the transaction, exact event block, intent, privilege, exploit, investment safety, token rights, or airdrop eligibility. Changes occurring and reversing between samples may be missed.",
-  "event_count": 92,
+  "event_count": 93,
   "events": [
+    {
+      "address": "0xb2000000000000000000001e800a7f5189430cD0",
+      "current": {
+        "decimals": 8,
+        "raw": "668577533052",
+        "units": "6685.77533052"
+      },
+      "event_id": "7b7338a099daeadcf958a160",
+      "field": "total_supply_raw",
+      "from_block": 75883580,
+      "from_block_hash": "0xa58eff66abf64006f3e33e70e95f367ea715aa036eb4cde3b35e778a4a9aae2e",
+      "kind": "REPORTED_SUPPLY_INCREASED",
+      "label": "MANUAL_REVIEW",
+      "limitation": "Only sampled values; event timing, cause and intervening changes are unknown.",
+      "meaning": "Contract-reported totalSupply differs between sampled blocks. This does not prove issuance, redemption, underlying stock ownership or a security incident.",
+      "previous": {
+        "decimals": 8,
+        "raw": "662877533052",
+        "units": "6628.77533052"
+      },
+      "scope": "token",
+      "ticker": "TSLAc",
+      "to_block": 76338611,
+      "to_block_hash": "0x2ba357b30e4212c2d49a84658f1441f3635460209d167eb4c337c89e93f61fe6"
+    },
     {
       "address": "0xb2000000000000000000001e800a7f5189430cD0",
       "current": {
@@ -2308,13 +2333,13 @@
   ],
   "mode": "OFFLINE_VERIFIED_SAMPLE_COMPARISON_NO_TRADES",
   "proxy_currently_conflicting_indicators": [],
-  "proxy_latest_block": 75883580,
-  "proxy_observation_count": 43,
+  "proxy_latest_block": 76338611,
+  "proxy_observation_count": 44,
   "schema_version": "equity-lens-change-review-1",
   "source_sha256": {
-    "history.json": "5772fc397022aeb8341b760fa050a834d7ff123a4f0c71ee387955cbdeb60faa",
-    "manifest.json": "64adaabf15efcbf989ebe452262f1aa46f54a75613da616950be307226292723",
-    "proxy_history.json": "47296e28b06ee020753e6be52864208f41a08aac0c7305aa296b1da6a2879790",
-    "proxy_manifest.json": "60d92d552323af6b3ec2483e62553a1e8ae3642b74155ca82e2081c35ee87544"
+    "history.json": "038fbdcf3ec90ad94e9d525717d63c17f171c5967b3ef90e9b071bc56d5c73bf",
+    "manifest.json": "70c5f0fa619c7f0af001258b1c05781f41ca275aed14d9b1994204e366ec24c7",
+    "proxy_history.json": "71fc27b929f1f0db119a47d73f92210c9b6a65f4b631b8e006df97f89e6b28a0",
+    "proxy_manifest.json": "71c3b53a8f5f2a95a14cef7dcb6fe83f0b69285d7bad8a9345f7be1fdeb062f7"
   }
 }
