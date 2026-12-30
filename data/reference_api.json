@@ -3,8 +3,8 @@
   "source_url": "https://api.coinbase.com/v1/tokenized-stocks",
   "chain_id": 8453,
   "status": "AVAILABLE",
-  "captured_at_utc": "2026-12-29T11:11:19+00:00",
-  "attempted_at_utc": "2026-12-29T11:11:19+00:00",
+  "captured_at_utc": "2026-12-30T10:51:40+00:00",
+  "attempted_at_utc": "2026-12-30T10:51:40+00:00",
   "pages_fetched": 6,
   "assets": [
     {
@@ -16,8 +16,8 @@
       "supply_field_present": true,
       "supply_note": "Omitted supply can mean API default zero; null is not an observed RPC value.",
       "multiplier": "1.0005003893019802",
-      "nav_reference_value": "343.71490523",
-      "nav_updated_at_utc": "2026-12-28T14:44:41+00:00",
+      "nav_reference_value": "342.64011769",
+      "nav_updated_at_utc": "2026-12-29T17:25:04+00:00",
       "nav_currency": null
     },
     {
@@ -25,12 +25,12 @@
       "contract_address": "0xb20000000000000000000078ee7ce2fe4908108c",
       "status": "AVAILABLE",
       "decimals": 8,
-      "total_supply_token_units": "114899.0811916",
+      "total_supply_token_units": "115250.64154166",
       "supply_field_present": true,
       "supply_note": "Omitted supply can mean API default zero; null is not an observed RPC value.",
       "multiplier": "1.00125056733618",
-      "nav_reference_value": "142.45559909",
-      "nav_updated_at_utc": "2026-12-29T01:56:34+00:00",
+      "nav_reference_value": "140.7278182",
+      "nav_updated_at_utc": "2026-12-30T05:17:46+00:00",
       "nav_currency": null
     },
     {
@@ -38,12 +38,12 @@
       "contract_address": "0xb2000000000000000000001e800a7f5189430cd0",
       "status": "AVAILABLE",
       "decimals": 8,
-      "total_supply_token_units": "6698.90607132",
+      "total_supply_token_units": "6674.00187023",
       "supply_field_present": true,
       "supply_note": "Omitted supply can mean API default zero; null is not an observed RPC value.",
       "multiplier": "1",
-      "nav_reference_value": "385.53549999",
-      "nav_updated_at_utc": "2026-12-28T20:55:25+00:00",
+      "nav_reference_value": "384.045425",
+      "nav_updated_at_utc": "2026-12-29T18:32:08+00:00",
       "nav_currency": null
     }
   ],

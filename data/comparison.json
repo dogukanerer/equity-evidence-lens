@@ -1,15 +1,15 @@
 {
   "chain_id": 8453,
   "earlier_block": {
-    "block_timestamp_utc": "2026-12-28T11:41:37+00:00",
-    "hash": "0x2ba357b30e4212c2d49a84658f1441f3635460209d167eb4c337c89e93f61fe6",
-    "number": 76338611
-  },
-  "interpretation": "Two observations only; not security certification or investment advice.",
-  "later_block": {
     "block_timestamp_utc": "2026-12-29T11:11:09+00:00",
     "hash": "0x77d186d4d8cd8b7ad673c21bf43b071484e9a18b3c0f3179428800d4b1eb9087",
     "number": 76761468
+  },
+  "interpretation": "Two observations only; not security certification or investment advice.",
+  "later_block": {
+    "block_timestamp_utc": "2026-12-30T10:51:31+00:00",
+    "hash": "0x2df23d0b06825145ac51e3f462f2869bf27a270e4365ebba185cb4a7ac25a8f8",
+    "number": 77187580
   },
   "results": [
     {
@@ -25,8 +25,8 @@
       "changes": [
         "RAW_TOTAL_SUPPLY_CHANGED"
       ],
-      "raw_supply_delta": "6192256166",
-      "raw_supply_pct_change": "0.053922",
+      "raw_supply_delta": "35156035006",
+      "raw_supply_pct_change": "0.305973",
       "status": "CHANGE_REVIEW",
       "ticker": "NVDAc"
     },
@@ -35,8 +35,8 @@
       "changes": [
         "RAW_TOTAL_SUPPLY_CHANGED"
       ],
-      "raw_supply_delta": "1313074080",
-      "raw_supply_pct_change": "0.196398",
+      "raw_supply_delta": "-2490420109",
+      "raw_supply_pct_change": "-0.371765",
       "status": "CHANGE_REVIEW",
       "ticker": "TSLAc"
     }

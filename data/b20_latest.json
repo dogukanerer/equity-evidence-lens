@@ -22,11 +22,11 @@
       "effective_at_unix": 0,
       "new_ui_multiplier_wad": "1001250567336180055",
       "pending_multiplier_update": false,
-      "raw_supply_units": "114899.0811916",
+      "raw_supply_units": "115250.64154166",
       "ticker": "NVDAc",
-      "total_supply_raw": "11489908119160",
-      "total_supply_ui_raw": "11504277022949",
-      "ui_adjusted_supply_units": "115042.77022949",
+      "total_supply_raw": "11525064154166",
+      "total_supply_ui_raw": "11539477022944",
+      "ui_adjusted_supply_units": "115394.77022944",
       "ui_multiplier_factor": "1.001250567336180055",
       "ui_multiplier_wad": "1001250567336180055"
     },
@@ -37,19 +37,19 @@
       "effective_at_unix": 0,
       "new_ui_multiplier_wad": "1000000000000000000",
       "pending_multiplier_update": false,
-      "raw_supply_units": "6698.90607132",
+      "raw_supply_units": "6674.00187023",
       "ticker": "TSLAc",
-      "total_supply_raw": "669890607132",
-      "total_supply_ui_raw": "669890607132",
-      "ui_adjusted_supply_units": "6698.90607132",
+      "total_supply_raw": "667400187023",
+      "total_supply_ui_raw": "667400187023",
+      "ui_adjusted_supply_units": "6674.00187023",
       "ui_multiplier_factor": "1",
       "ui_multiplier_wad": "1000000000000000000"
     }
   ],
   "block": {
-    "hash": "0x77d186d4d8cd8b7ad673c21bf43b071484e9a18b3c0f3179428800d4b1eb9087",
-    "number": 76761468,
-    "timestamp_utc": "2026-12-29T11:11:09+00:00"
+    "hash": "0x2df23d0b06825145ac51e3f462f2869bf27a270e4365ebba185cb4a7ac25a8f8",
+    "number": 77187580,
+    "timestamp_utc": "2026-12-30T10:51:31+00:00"
   },
   "chain_id": 8453,
   "mode": "LIVE_BASE_MAINNET_READ_ONLY",
