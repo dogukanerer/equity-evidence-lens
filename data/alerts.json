@@ -1,10 +1,60 @@
 {
-  "base_latest_block": 77187580,
-  "base_observation_count": 49,
+  "base_latest_block": 77624494,
+  "base_observation_count": 50,
   "chain_id": 8453,
   "disclaimer": "Changes are observed differences between verified sampled blocks, not proof of the transaction, exact event block, intent, privilege, exploit, investment safety, token rights, or airdrop eligibility. Changes occurring and reversing between samples may be missed.",
-  "event_count": 97,
+  "event_count": 99,
   "events": [
+    {
+      "address": "0xb20000000000000000000078ee7ce2fE4908108C",
+      "current": {
+        "decimals": 8,
+        "raw": "11864239991912",
+        "units": "118642.39991912"
+      },
+      "event_id": "7c9046960f95ee223d547c14",
+      "field": "total_supply_raw",
+      "from_block": 77187580,
+      "from_block_hash": "0x2df23d0b06825145ac51e3f462f2869bf27a270e4365ebba185cb4a7ac25a8f8",
+      "kind": "REPORTED_SUPPLY_INCREASED",
+      "label": "MANUAL_REVIEW",
+      "limitation": "Only sampled values; event timing, cause and intervening changes are unknown.",
+      "meaning": "Contract-reported totalSupply differs between sampled blocks. This does not prove issuance, redemption, underlying stock ownership or a security incident.",
+      "previous": {
+        "decimals": 8,
+        "raw": "11525064154166",
+        "units": "115250.64154166"
+      },
+      "scope": "token",
+      "ticker": "NVDAc",
+      "to_block": 77624494,
+      "to_block_hash": "0x04125bbe4aceecb57db2592c3f2c8a1d1cbe6b5349c8d88891dc88685d5ab2e4"
+    },
+    {
+      "address": "0xb2000000000000000000001e800a7f5189430cD0",
+      "current": {
+        "decimals": 8,
+        "raw": "668223517132",
+        "units": "6682.23517132"
+      },
+      "event_id": "f3c28dc798c52fa6173365e6",
+      "field": "total_supply_raw",
+      "from_block": 77187580,
+      "from_block_hash": "0x2df23d0b06825145ac51e3f462f2869bf27a270e4365ebba185cb4a7ac25a8f8",
+      "kind": "REPORTED_SUPPLY_INCREASED",
+      "label": "MANUAL_REVIEW",
+      "limitation": "Only sampled values; event timing, cause and intervening changes are unknown.",
+      "meaning": "Contract-reported totalSupply differs between sampled blocks. This does not prove issuance, redemption, underlying stock ownership or a security incident.",
+      "previous": {
+        "decimals": 8,
+        "raw": "667400187023",
+        "units": "6674.00187023"
+      },
+      "scope": "token",
+      "ticker": "TSLAc",
+      "to_block": 77624494,
+      "to_block_hash": "0x04125bbe4aceecb57db2592c3f2c8a1d1cbe6b5349c8d88891dc88685d5ab2e4"
+    },
     {
       "address": "0xb20000000000000000000078ee7ce2fE4908108C",
       "current": {
@@ -2433,13 +2483,13 @@
   ],
   "mode": "OFFLINE_VERIFIED_SAMPLE_COMPARISON_NO_TRADES",
   "proxy_currently_conflicting_indicators": [],
-  "proxy_latest_block": 77187580,
-  "proxy_observation_count": 46,
+  "proxy_latest_block": 77624494,
+  "proxy_observation_count": 47,
   "schema_version": "equity-lens-change-review-1",
   "source_sha256": {
-    "history.json": "0df2d223d79ed83ccdbf1401efe125ef2aa08f94c7d01cd035f0f2c8d9ec3789",
-    "manifest.json": "d60a4737e9a03e5adf026dbf313b0a16f968397d2925dc4c444806e0120b90df",
-    "proxy_history.json": "4e12046a03cc390895434508b7c0579fde880823ce5ff406eeefc04bb6ac04f8",
-    "proxy_manifest.json": "31ff78020294d8570057b48f0db89b159545c0e7b035aab21008da8a1f2a415b"
+    "history.json": "51c9d4a3fe59d2e4cd9654d83f8cad454a0b718cb5dc71fc29fe5133a4204123",
+    "manifest.json": "3aeb3117ee1aa8e29a0fdbce38d9cb3e51056e0b7144d10071087615b47e99b4",
+    "proxy_history.json": "2ee599c3ac5a7b9855ab3429cd28032be84ef231db47bd7c612ef8e095e90563",
+    "proxy_manifest.json": "e22b69a74485768b9231a6ab9d2899df043b1abb11822fa68a4bcd1102ddf66f"
   }
 }
