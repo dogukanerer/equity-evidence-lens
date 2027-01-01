@@ -1,8 +1,8 @@
 {
   "chain_id": 8453,
   "files_sha256": {
-    "b20_history.json": "759e1eb214d11f658afed803a3ecdff91aaaff1198f684da34c0f732b5412440",
-    "b20_latest.json": "9eda21f50534f20345929fe5d3c2f2bee780a88d334684ff0aaa0fa701c12c5a"
+    "b20_history.json": "985d36c9b0abe617b94948f1c79887c7d6c572d4b1bfdb5adc65c1468feed107",
+    "b20_latest.json": "56a205f154fca6210b09c645fe8da9021d7046c4a590c178a846e034d1d22d30"
   },
   "schema_version": "equity-lens-b20-manifest-1",
   "scope": "Integrity of public B20 observations, not cryptographic blockchain state proof."
